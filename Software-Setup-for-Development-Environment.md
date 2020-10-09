@@ -7,6 +7,7 @@ use sudo on Mac OS for right permissions
 **npm**  => 6.14.8
 
 (sudo) npm cache clean -f
+
 npm install npm@latest -g
 
 npm -v
