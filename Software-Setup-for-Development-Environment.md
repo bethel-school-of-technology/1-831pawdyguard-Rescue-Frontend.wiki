@@ -1,5 +1,7 @@
 ### Welcome to the 1-831pawdyguard-Rescue-Frontend wiki!
 
+@angular/cli
+
 Software Setup and Versions we use for the dev environment 
 
 use sudo on Mac OS for right permissions
