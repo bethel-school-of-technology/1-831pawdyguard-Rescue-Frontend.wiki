@@ -3,6 +3,7 @@ or
  npm init –yes
 
 Install express framework, mySql, and body-parser
+
  npm install express –save (Express Framework)
  npm install mysql –save (for connecting to DB)
 
