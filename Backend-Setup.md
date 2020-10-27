@@ -14,7 +14,7 @@ nodemon will help us to keep track of changes to our application by watching cha
  npm install --save-dev nodemon
 
 
-As we switched to MongoDB we use mongoose as middleware
+As we switched to MongoDB we use mongoose as middleware:   
 npm install --save mongoose
 
 For the Signup and Login Validation process an additional mongoose package is used:   
