@@ -24,7 +24,7 @@ npm install --save mongoose-unique-validator
 const uniqueValidator = require('mongoose-unique-validator');
 
 
-For hashing passwords we use bcrypt
+For hashing passwords we use bcrypt:    
 npm install --save bcrypt
 
  // npm install mysql –save (for connecting to DB)
