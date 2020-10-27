@@ -17,11 +17,15 @@ nodemon will help us to keep track of changes to our application by watching cha
 As we switched to MongoDB we use mongoose as middleware
 npm install --save mongoose
 
-For the Signup and Login Validation process an additional mongoose package is used
+For the Signup and Login Validation process an additional mongoose package is used:   
 npm install --save mongoose-unique-validator
 
 => used in backend/models/user.js for validation of unique login.
 const uniqueValidator = require('mongoose-unique-validator');
+
+
+For hashing passwords we use bcrypt
+npm install --save bcrypt
 
  // npm install mysql –save (for connecting to DB)
 //npm install -g sequelize-cli
