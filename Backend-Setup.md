@@ -27,6 +27,9 @@ const uniqueValidator = require('mongoose-unique-validator');
 For hashing passwords we use bcrypt:    
 npm install --save bcrypt
 
+Jason WebToken for Auth Functionality:   
+npm install --jsonwebtoken
+
  // npm install mysql –save (for connecting to DB)
 //npm install -g sequelize-cli
 //npm install -g sequelize
