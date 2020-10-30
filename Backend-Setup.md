@@ -2,9 +2,11 @@
 or
  npm init –yes
 
-Install express framework, mongoose, and body-parser
+Install express framework, mongoose, cors, and body-parser
 
  npm install express –save (Express Framework)
+ 
+ npm install cors
 
  npm install body-parser
 o This is a node.js middleware for handling JSON, Raw, Text and URL encoded form data.
