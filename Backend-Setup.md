@@ -32,7 +32,8 @@ npm install --save bcrypt
 Jason WebToken for Auth Functionality:   
 npm install --jsonwebtoken
 
- // npm install mysql –save (for connecting to DB)
-//npm install -g sequelize-cli
-//npm install -g sequelize
+Dotenv is a zero-dependency module that loads environment variables:   
+npm install dotenv --save
+
+ 
 
