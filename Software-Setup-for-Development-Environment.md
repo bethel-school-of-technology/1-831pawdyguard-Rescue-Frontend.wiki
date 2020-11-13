@@ -31,3 +31,8 @@ It also asked for a choice for prebuilt theme name - I chose Indigo/Pink but we 
 it set up global Angular Material typography styles
 it set up browser animations for Angular Material
 this updated the following files for me: src/app/app.module.ts, angular.json, src/index.html, src/styles.css
+
+
+npm install @angular/flex-layout --save
+
+npm install @ngmodule/material-carousel
