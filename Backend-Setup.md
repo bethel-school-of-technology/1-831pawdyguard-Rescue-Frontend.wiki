@@ -4,7 +4,7 @@ or
 
 Install express framework, mongoose, cors, and body-parser
 
- npm install express –save (Express Framework)
+ npm install express --save (Express Framework)
  
  npm install cors
 
