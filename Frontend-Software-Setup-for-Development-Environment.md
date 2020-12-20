@@ -22,6 +22,9 @@ n stable
 node -v
 
 
+npm install -g @angular/cli
+
+
 **CSS Framework angular material**
 
 ng add @angular/material
